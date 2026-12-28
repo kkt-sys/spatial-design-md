@@ -26,6 +26,7 @@ AI-generated presentation pages all look like SaaS landing pages. Spatial design
 | File | What |
 |------|------|
 | [`DESIGN.md`](./DESIGN.md) | 规范本体：结构、令牌、Agent 硬规则、提示词模板、验收清单 |
+| [`examples/graduation-design/`](./examples/graduation-design/) | 真实案例：毕业设计嵌入式口袋公园，案例四段式 + 三方案对比表 |
 | [`examples/conch-museum/`](./examples/conch-museum/) | 概念案例：贝壳博物馆，旧仓库螺旋改造 |
 
 ## Quick start / 快速开始
