@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conch Museum 贝壳博物馆 — Spatial Presentation</title>
+<style>
+  :root{--ink:#12161A;--titanium:#8A9299;--bone:#E5E2DC;--teal:#3B5259;--accent:#7C5CFF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bone);color:var(--ink);font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:17px;line-height:1.7}
+  .cap{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--titanium)}
+  section{padding:clamp(80px,12vw,160px) 8vw;max-width:1200px;margin:0 auto}
+  h1{font-size:clamp(48px,9vw,110px);line-height:1.02;letter-spacing:-.02em;font-weight:800}
+  h2{font-size:clamp(30px,4.5vw,52px);line-height:1.15;margin:14px 0 26px}
+  p{max-width:65ch}
+  .hero{min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(180deg,#d8d2c7,var(--bone))}
+  .hero .concept{font-size:clamp(20px,2.6vw,28px);margin-top:28px;max-width:34ch}
+  .rule{width:72px;height:3px;background:var(--teal);margin:34px 0}
+  .dark{background:var(--ink);color:var(--bone);max-width:none}
+  .dark .inner{max-width:1200px;margin:0 auto}
+  .dark .cap{color:var(--titanium)}
+  .path{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;background:var(--titanium);margin-top:36px}
+  .path div{background:var(--ink);padding:26px 22px}
+  .path b{display:block;font-size:26px;margin-bottom:8px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+  .sw{height:130px;padding:14px;display:flex;align-items:flex-end;font-family:ui-monospace,monospace;font-size:12px}
+  table{width:100%;border-collapse:collapse;margin-top:30px}
+  td,th{border-top:1px solid var(--titanium);padding:16px 8px;text-align:left}
+  th{font-family:ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--titanium)}
+  .ai{color:var(--accent);font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+  footer{padding:60px 8vw;border-top:1px solid var(--titanium);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <p class="cap">Adaptive Reuse · Waterfront · <span class="ai">Generated per DESIGN.md</span></p>
+  <h1>Conch Museum<br>贝壳博物馆</h1>
+  <p class="concept">把一座旧红砖仓库，盘成一枚可以走进去的海螺。</p>
+  <div class="rule"></div>
+  <p class="cap">01 Hero — Identity in one screen</p>
+</section>
+
+<section>
+  <p class="cap">02 Site / 场地</p>
+  <h2>先有仓库，后有博物馆</h2>
+  <p>基地是一座临水旧红砖仓库：承重砖墙、木桁架屋顶、朝向水面的长立面。改造不推倒重来——砖墙保留为展陈背景，屋顶开天窗引入北向漫射光，水岸一侧打开为公共平台。约束即素材：层高、柱距、开洞位置全部由旧建筑决定，新介入只做减法和一条新流线。</p>
+</section>
+
+<section class="dark"><div class="inner">
+  <p class="cap">03 Concept / 概念</p>
+  <h2>一条螺旋，生成全部空间</h2>
+  <p>海螺的生长逻辑是等角螺旋：每一圈比上一圈大，却始终绕着同一个中心。展厅沿螺旋坡道展开，展品从微观贝壳标本逐圈放大到海洋生态全景——参观者的身体先理解了贝壳，眼睛再看到展品。</p>
+</div></section>
+
+<section>
+  <p class="cap">04 Circulation / 流线</p>
+  <h2>入口在壳口，高潮在壳心</h2>
+  <div class="path" style="background:var(--titanium)">
+    <div style="background:var(--bone)"><b>01</b>水岸平台<br><span class="cap">Threshold</span></div>
+    <div style="background:var(--bone)"><b>02</b>壳口大厅<br><span class="cap">Entry</span></div>
+    <div style="background:var(--bone)"><b>03</b>螺旋坡道展廊<br><span class="cap">Sequence</span></div>
+    <div style="background:var(--bone)"><b>04</b>壳心穹顶厅<br><span class="cap">Climax</span></div>
+    <div style="background:var(--bone)"><b>05</b>屋顶观水台<br><span class="cap">Exit</span></div>
+  </div>
+</section>
+
+<section>
+  <p class="cap">05 Material &amp; Light / 材料与光</p>
+  <h2>旧砖、贝母、北光</h2>
+  <p>保留红砖与木桁架，新增构件只用两种材料：哑光钛金属（坡道与栏杆）和贝母色微水泥（壳心穹顶）。天窗朝北，展品区全天无直射光；壳心穹顶开一圆洞，正午一束光落进大厅正中——博物馆的时钟。</p>
+  <div class="swatches">
+    <div class="sw" style="background:#12161A;color:#E5E2DC">Graphite<br>#12161A</div>
+    <div class="sw" style="background:#8A9299;color:#12161A">Titanium<br>#8A9299</div>
+    <div class="sw" style="background:#E5E2DC;color:#12161A;border:1px solid #8A9299">Bone<br>#E5E2DC</div>
+    <div class="sw" style="background:#3B5259;color:#E5E2DC">Muted Teal<br>#3B5259</div>
+    <div class="sw" style="background:#7C5CFF;color:#fff">Agent Violet<br>#7C5CFF</div>
+  </div>
+</section>
+
+<section>
+  <p class="cap">06 Data / 数据</p>
+  <h2>数字说话，不编数字</h2>
+  <table>
+    <tr><th>Item</th><th>Value</th><th>Note</th></tr>
+    <tr><td>建筑类型</td><td>旧红砖仓库改造</td><td>Adaptive reuse</td></tr>
+    <tr><td>核心流线</td><td>等角螺旋坡道</td><td>单向参观序列</td></tr>
+    <tr><td>建筑面积</td><td>TBD</td><td>测绘后填入，不估算</td></tr>
+    <tr><td>展厅数量</td><td>TBD</td><td>深化设计阶段确定</td></tr>
+  </table>
+</section>
+
+<footer>
+  <span class="cap">Conch Museum — Concept Presentation</span>
+  <span class="cap">Kevin-Duo · Generated with DESIGN.md spec v0.1</span>
+</footer>
+
+</body>
+</html>
